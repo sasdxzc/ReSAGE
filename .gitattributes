@@ -1,0 +1,3 @@
+* text=auto eol=lf
+F10/** -text !eol
+verified/** -text !eol

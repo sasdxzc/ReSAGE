@@ -1,0 +1,62 @@
+{
+  "ETTh2": {
+    "dataset": "ETTh2",
+    "data": "ETTh2",
+    "data_path": "ETTh2.csv",
+    "target": "OT",
+    "freq": "h",
+    "features": "M",
+    "enc_in": 7,
+    "dec_in": 7,
+    "c_out": 7,
+    "root_path": "dataset/ETT-small"
+  },
+  "ETTm1": {
+    "dataset": "ETTm1",
+    "data": "ETTm1",
+    "data_path": "ETTm1.csv",
+    "target": "OT",
+    "freq": "t",
+    "features": "M",
+    "enc_in": 7,
+    "dec_in": 7,
+    "c_out": 7,
+    "root_path": "dataset/ETT-small"
+  },
+  "Weather": {
+    "dataset": "Weather",
+    "data": "custom",
+    "data_path": "weather.csv",
+    "target": "OT",
+    "freq": "t",
+    "features": "M",
+    "enc_in": 21,
+    "dec_in": 21,
+    "c_out": 21,
+    "root_path": "dataset/weather"
+  },
+  "ECL": {
+    "dataset": "ECL",
+    "data": "custom",
+    "data_path": "electricity.csv",
+    "target": "OT",
+    "freq": "h",
+    "features": "M",
+    "enc_in": 321,
+    "dec_in": 321,
+    "c_out": 321,
+    "root_path": "dataset/electricity"
+  },
+  "Traffic": {
+    "dataset": "Traffic",
+    "data": "custom",
+    "data_path": "traffic.csv",
+    "target": "OT",
+    "freq": "h",
+    "features": "M",
+    "enc_in": 862,
+    "dec_in": 862,
+    "c_out": 862,
+    "root_path": "dataset/traffic"
+  }
+}

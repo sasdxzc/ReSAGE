@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "file": "itransformer/model.py",
+      "source": "F7/f7/vendor/itransformer.py",
+      "source_sha256": "978d19ec2c517919ca767f498e3e45c7286821ed043302eb5a2df794f72baff2",
+      "vendored_sha256": "978d19ec2c517919ca767f498e3e45c7286821ed043302eb5a2df794f72baff2",
+      "changes": "Unchanged source"
+    },
+    {
+      "file": "itransformer/embedding.py",
+      "source": "F7/f7/vendor/embedding.py",
+      "source_sha256": "5567abca700c958244bd6e872b8295647df9925523bf65c074c606790738869f",
+      "vendored_sha256": "5567abca700c958244bd6e872b8295647df9925523bf65c074c606790738869f",
+      "changes": "Unchanged source"
+    },
+    {
+      "file": "itransformer/attention.py",
+      "source": "F7/f7/vendor/attention.py",
+      "source_sha256": "f66776de2f3129f965e08d806d1f712eff4a013444192f7f0061caafe8d3b6a6",
+      "vendored_sha256": "f66776de2f3129f965e08d806d1f712eff4a013444192f7f0061caafe8d3b6a6",
+      "changes": "Unchanged source"
+    },
+    {
+      "file": "itransformer/encoder.py",
+      "source": "F7/f7/vendor/encoder.py",
+      "source_sha256": "f5cddc3aa60f9bc2d568ec8646c3b569cab16ca0566c3d9b30eac36e89e22860",
+      "vendored_sha256": "f5cddc3aa60f9bc2d568ec8646c3b569cab16ca0566c3d9b30eac36e89e22860",
+      "changes": "Unchanged source"
+    },
+    {
+      "file": "itransformer/masking.py",
+      "source": "F7/f7/vendor/masking.py",
+      "source_sha256": "336656e9a8a121333ce2fb82773b117438ae804ffb82ef6aa33e015a4702f034",
+      "vendored_sha256": "336656e9a8a121333ce2fb82773b117438ae804ffb82ef6aa33e015a4702f034",
+      "changes": "Unchanged source"
+    }
+  ],
+  "licenses": {
+    "iTransformer": "No top-level license was present in the supplied local F7 extraction or workspace; original extraction provenance retained"
+  }
+}
